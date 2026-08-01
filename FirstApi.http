@@ -1,6 +1,6 @@
 @FirstApi_HostAddress = http://localhost:5251
 
-GET {{FirstApi_HostAddress}}/weatherforecast/
+GET {{FirstApi_HostAddress}}/api/v1/alunos/
 Accept: application/json
 
 ###
